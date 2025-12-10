@@ -1,9 +1,15 @@
-img [
-    width: 200px;
-]
-body [
+img {
+    width: 400px;
+    height: 400px;
+
+}
+body {
     text-align: center;
-    <font-family/>: 'Arial' ;
-    background; azure;
+    font-family: 'Arial' ;
+    background: azure;
     color: purple;
-]    
+}
+
+/* html {
+    background: rgb(70, 70, 70);
+} */
